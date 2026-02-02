@@ -1,0 +1,11 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump A,Pump,50.5,10.2,75.3
+Valve B,Valve,0,15.0,80.1
+Reactor C,Reactor,100.0,20.5,90.0
+Pump D,Pump,45.2,9.8,72.4
+Valve E,Valve,0,12.3,78.5
+Reactor F,Reactor,95.7,18.9,85.2
+Pump G,Pump,52.1,11.0,76.8
+Valve H,Valve,0,14.5,82.3
+Reactor I,Reactor,110.0,22.1,92.5
+Pump J,Pump,48.9,10.5,74.1
